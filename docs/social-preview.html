@@ -1,0 +1,36 @@
+<!doctype html>
+<!-- GitHub social preview, 1280×640. Render with:
+     "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new \
+       --screenshot=social-preview.png --window-size=1280,640 --hide-scrollbars \
+       "file://$(pwd)/social-preview.html"
+     Then upload under Settings → Social preview. -->
+<html><head><meta charset="utf-8"><style>
+  html, body { margin: 0; }
+  body {
+    width: 1280px; height: 640px; overflow: hidden;
+    background: radial-gradient(120% 140% at 15% 0%, #2f343c 0%, #1a1d22 55%, #111316 100%);
+    font-family: -apple-system, "SF Pro Display", "Helvetica Neue", sans-serif;
+    color: #fff; display: flex; align-items: center;
+    -webkit-font-smoothing: antialiased;
+  }
+  .text { margin-left: 96px; width: 560px; }
+  .icon { width: 148px; height: 148px; margin: 0 0 14px -18px; display: block; }
+  h1 { font-size: 92px; line-height: 1; font-weight: 700; letter-spacing: -2.5px; margin: 0 0 22px; }
+  p { font-size: 34px; line-height: 1.3; font-weight: 400; margin: 0; color: rgba(255,255,255,.72); }
+  .free { margin-top: 30px; font-size: 22px; color: rgba(255,255,255,.45); letter-spacing: .2px; }
+  .panel {
+    position: absolute; right: 96px; top: 50%; transform: translateY(-50%);
+    width: 460px; border-radius: 22px; overflow: hidden; background: #fff;
+    box-shadow: 0 30px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(255,255,255,.08);
+  }
+  .panel img { display: block; width: 100%; }
+</style></head>
+<body>
+  <div class="text">
+    <img class="icon" src="../Resources/icon/icon-1024.png" alt="">
+    <h1>Batteri</h1>
+    <p>The battery level of all your Apple devices, in the Mac menu bar.</p>
+    <div class="free">Free and open source · macOS 14+</div>
+  </div>
+  <div class="panel"><img src="panel.png" alt=""></div>
+</body></html>
